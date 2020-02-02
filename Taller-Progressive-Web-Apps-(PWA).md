@@ -23,7 +23,7 @@ https://github.com/dtmaciasca/atm-aspectos/blob/master/Report_Viewer_PWA_Version
 
 ## Herramientas que se implementaron.
 
-* **Glitch**: Es una herramienta para crear aplicaciones web, donde se puede desarrollar sin necesidad de instalar nada en el ordenador. Se importo el repositorio de github en Glitch y se trabajo desde allí. Se utilizo Glitch porque es una herramienta muy fácil de usar, esta compila y despliega el código a medida que uno le va realizando cambios. También, deja deja el aplicativo expuesto para poderlo compartir, ya sea solo el aplicativo o el código fuente. (Punto F6)
+* **Glitch**: Es una herramienta para crear aplicaciones web, donde se puede desarrollar sin necesidad de instalar nada en el ordenador. Se importo el repositorio de github en Glitch y se trabajo desde allí. Se utilizo Glitch porque es una herramienta muy fácil de usar, esta compila y despliega el código a medida que uno le va realizando cambios. También, deja el aplicativo desplegado para poderlo compartir, ya sea solo el aplicativo o el código fuente. (Punto F6)
 
 ![](https://github.com/dtmaciasca/atm-aspectos/blob/master/11.png)
 
